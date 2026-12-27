@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="73 73 1108 1108" width="512" height="512">
+  <title>OpenDive</title>
+  <defs>
+    <linearGradient id="deep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d2550"/>
+      <stop offset="1" stop-color="#030a1c"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3dfbff"/>
+      <stop offset="1" stop-color="#00cfe8"/>
+    </linearGradient>
+  </defs>
+  <rect x="73" y="73" width="1108" height="1108" rx="250" fill="url(#deep)"/>
+  <g fill="#fff">
+    <path d="M362 819A362 362 0 1 1 892 819L818 784A276 276 0 1 0 436 784Z"/>
+    <circle cx="627" cy="600" r="59"/>
+    <path d="M325 584C440 570 510 600 578 666C610 697 644 697 676 666C744 600 814 570 929 584V616C790 645 684 740 640 980H614C570 740 464 645 325 616Z"/>
+  </g>
+  <path d="M569 975H685L627 1056Z" fill="url(#arrow)" stroke="url(#arrow)" stroke-width="20" stroke-linejoin="round"/>
+</svg>

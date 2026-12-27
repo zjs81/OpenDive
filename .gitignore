@@ -1,0 +1,9 @@
+__pycache__/
+
+# Voices whose terms don't allow us to share recordings. See NOTICE.md.
+opendive/samples/pocket_cosette.ogg
+opendive/samples/pocket_jean.ogg
+opendive/samples/en_US-lessac-medium.ogg
+opendive/samples/en_US-ryan-high.ogg
+opendive/samples/en_US-amy-medium.ogg
+opendive/samples/en_GB-alan-medium.ogg
