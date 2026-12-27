@@ -6,6 +6,20 @@ Talk or type, and Claude Code operates your Linux desktop alongside you. Inspire
 
 It has its own cursor, talks back, draws on your screen, and you can cut in at any time to correct it.
 
+**Ask about something, and it draws on your screen**
+
+![Claude circling and labelling the supports on a 3D model](docs/draws-on-screen.gif)
+
+**It fills in forms with its own cursor**
+
+![Claude filling in the name, description and tags of an online listing](docs/fills-in-forms.gif)
+
+**It works in your apps, like cropping a photo**
+
+![Claude choosing a crop ratio and cropping a photo of a keyboard](docs/edits-photos.gif)
+
+*Real use, sped up 1.5-1.8x with the waiting trimmed.*
+
 > OpenDive is an independent project. It is not made or endorsed by Anthropic or OpenAI. It controls
 > your real desktop, so read [Safety](#safety) first.
 
