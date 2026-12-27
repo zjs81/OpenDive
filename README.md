@@ -18,7 +18,7 @@ It has its own cursor, talks back, draws on your screen, and you can cut in at a
 
 ![Claude choosing a crop ratio and cropping a photo of a keyboard](docs/edits-photos.gif)
 
-*Real use, sped up 1.5-1.8x with the waiting trimmed.*
+*Done with Claude Sonnet 5.6 on low effort. Real use, sped up 1.5-1.8x with the waiting trimmed.*
 
 > OpenDive is an independent project. It is not made or endorsed by Anthropic or OpenAI. It controls
 > your real desktop, so read [Safety](#safety) first.
